@@ -6,7 +6,7 @@
 #  Copyright 2012 Colorado School of Mines. All rights reserved.
 #
 
-USERNAME = change-me
+USERNAME = katie_schneiderassaf
 
 CXX = g++
 LD = g++
